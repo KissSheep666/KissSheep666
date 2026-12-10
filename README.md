@@ -14,16 +14,16 @@
 ## 📝 最新文章
 
 <!-- BLOG-POST-LIST:START -->
-- [大模型的「思考」是怎么回事：没有思考模块，只有一块草稿纸](https://kisslua.vercel.app/posts/how-thinking-works/)
-- [图片是怎么变成 token 的：多模态模型看懂一张图的四步链路](https://kisslua.vercel.app/posts/image-to-token-multimodal-pipeline/)
-- [Agent 实战（机制篇）：上下文压缩——检测、时机、边界，以及 roleplay 与 coding 的分岔](https://kisslua.vercel.app/posts/agent-compaction-mechanism/)
-- [模型的上下文到底由什么决定：从自注意力、KV Cache 到 1M 窗口](https://kisslua.vercel.app/posts/model-context-explained/)
-- [从一团噪声到一张图：文生图到底是怎么工作的？](https://kisslua.vercel.app/posts/text-to-image-principles/)
-- [机器人怎么从客厅走到卧室？一个纯 Python 家庭导航仿真](https://kisslua.vercel.app/posts/home-nav-sim-intro/)
-- [PostgreSQL 入门：AI 时代它为什么又火了，以及和 MySQL 的关键差异](https://kisslua.vercel.app/posts/postgresql-intro-ai-era/)
-- [Agent 实战（参考篇）：Claude Code、pi、Codex、Gemini CLI 是怎么 compact 的](https://kisslua.vercel.app/posts/agent-compaction-reference/)
-- [分布式锁选型：一个扣库存场景，五种方案，以及那个不需要锁的做法](https://kisslua.vercel.app/posts/distributed-lock-selection/)
-- [向量数据库选型：先弄懂 HNSW 在算什么，再决定要不要上专用库](https://kisslua.vercel.app/posts/vector-db-selection/)
+- [大模型数学笔记（附2）：《Attention Is All You Need》精读](https://kisslua.vercel.app/posts/ai-math-32-attention-paper/)
+- [大模型数学笔记（附1）：Transformer 全景图——把零件拼回整机](https://kisslua.vercel.app/posts/ai-math-31-transformer-panorama/)
+- [大模型数学笔记（三十）：前沿与未来——下一程](https://kisslua.vercel.app/posts/ai-math-30-frontier/)
+- [大模型数学笔记（二十九）：串讲——从 N-gram 到 Transformer 的接力](https://kisslua.vercel.app/posts/ai-math-29-recap/)
+- [大模型数学笔记（二十八）：模型蒸馏——把本事教给小模型](https://kisslua.vercel.app/posts/ai-math-28-distillation/)
+- [大模型数学笔记（二十七）：MoE——参数越多越聪明，怎么还不变慢](https://kisslua.vercel.app/posts/ai-math-27-moe/)
+- [大模型数学笔记（二十六）：KV 缓存、稀疏注意力与 FlashAttention——把 O&lpar;n²&rpar; 摁下去](https://kisslua.vercel.app/posts/ai-math-26-kv-sparse-flash/)
+- [大模型数学笔记（二十五）：预训练 · 监督微调 · 强化学习——从接话到帮忙](https://kisslua.vercel.app/posts/ai-math-25-pretrain-sft-rlhf/)
+- [大模型数学笔记（二十四）：残差连接与层归一化——96 层怎么稳住](https://kisslua.vercel.app/posts/ai-math-24-residual-layernorm/)
+- [大模型数学笔记（二十三）：编码器、解码器与大语言模型——BERT 和 GPT 差在哪](https://kisslua.vercel.app/posts/ai-math-23-encoder-decoder/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
