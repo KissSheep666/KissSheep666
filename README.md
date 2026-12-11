@@ -14,16 +14,16 @@
 ## 📝 最新文章
 
 <!-- BLOG-POST-LIST:START -->
-- [大模型数学笔记（附2）：《Attention Is All You Need》精读](https://kisslua.vercel.app/posts/ai-math-32-attention-paper/)
-- [大模型数学笔记（附1）：Transformer 全景图——把零件拼回整机](https://kisslua.vercel.app/posts/ai-math-31-transformer-panorama/)
-- [大模型数学笔记（三十）：前沿与未来——下一程](https://kisslua.vercel.app/posts/ai-math-30-frontier/)
-- [大模型数学笔记（二十九）：串讲——从 N-gram 到 Transformer 的接力](https://kisslua.vercel.app/posts/ai-math-29-recap/)
-- [大模型数学笔记（二十八）：模型蒸馏——把本事教给小模型](https://kisslua.vercel.app/posts/ai-math-28-distillation/)
-- [大模型数学笔记（二十七）：MoE——参数越多越聪明，怎么还不变慢](https://kisslua.vercel.app/posts/ai-math-27-moe/)
-- [大模型数学笔记（二十六）：KV 缓存、稀疏注意力与 FlashAttention——把 O&lpar;n²&rpar; 摁下去](https://kisslua.vercel.app/posts/ai-math-26-kv-sparse-flash/)
-- [大模型数学笔记（二十五）：预训练 · 监督微调 · 强化学习——从接话到帮忙](https://kisslua.vercel.app/posts/ai-math-25-pretrain-sft-rlhf/)
-- [大模型数学笔记（二十四）：残差连接与层归一化——96 层怎么稳住](https://kisslua.vercel.app/posts/ai-math-24-residual-layernorm/)
-- [大模型数学笔记（二十三）：编码器、解码器与大语言模型——BERT 和 GPT 差在哪](https://kisslua.vercel.app/posts/ai-math-23-encoder-decoder/)
+- [破甲的技术底子：拒答只是残差流里的一个方向](https://kisslua.vercel.app/posts/alignment-refusal-direction/)
+- [【译文】拒答在语言模型里由单一方向介导](https://kisslua.vercel.app/posts/translation-refusal-direction/)
+- [DSH 架构拆解（一）：没有内核的 harness——Cordis 的五个概念](https://kisslua.vercel.app/posts/dsh-01-skeleton/)
+- [pi 源码阅读（七）：循环的下半场，agent_end 之后还有一圈](https://kisslua.vercel.app/posts/pi-07-recovery/)
+- [pi 源码阅读（八）：扩展能注册什么，能改什么，改不了什么](https://kisslua.vercel.app/posts/pi-08-extensions/)
+- [pi 源码阅读（九）：启动时到底装配了什么](https://kisslua.vercel.app/posts/pi-09-startup/)
+- [pi 源码阅读（十）：缓存的账，是一次期望收益计算](https://kisslua.vercel.app/posts/pi-10-cache/)
+- [pi 源码阅读（六）：会话是一棵树，压缩是一个检查点](https://kisslua.vercel.app/posts/pi-06-session-tree/)
+- [pi 源码阅读（五）：评测不是跑一遍，是一门实验课](https://kisslua.vercel.app/posts/pi-05-evals/)
+- [pi 源码阅读（三）：权限不是一个模块，是一个接缝](https://kisslua.vercel.app/posts/pi-03-permission/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
