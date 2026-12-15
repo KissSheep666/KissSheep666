@@ -14,16 +14,16 @@
 ## 📝 最新文章
 
 <!-- BLOG-POST-LIST:START -->
+- [Agent 评测（零）：当一个 Agent 没有 pass/fail，评测到底难在哪](https://kisslua.vercel.app/posts/agent-eval-00-why-hard/)
+- [Agent 评测（一）：一个任务如何定义“成功”——reward_basis、参考轨迹与 DB 终态](https://kisslua.vercel.app/posts/agent-eval-01-task-and-reward/)
+- [Agent 评测（二）：一次评测在代码里怎么跑起来——Orchestrator 的三方循环](https://kisslua.vercel.app/posts/agent-eval-02-simulation-loop/)
+- [Agent 评测（三）：五种打分器，各自该在什么时候用](https://kisslua.vercel.app/posts/agent-eval-03-evaluators/)
+- [Agent 评测（四）：基准工程——pin、frame、cell 与 pass^k](https://kisslua.vercel.app/posts/agent-eval-04-benchmark-engineering/)
+- [Agent 评测（五）：如果我来设计一套 agent eval](https://kisslua.vercel.app/posts/agent-eval-05-design-your-own/)
 - [破甲的技术底子：拒答只是残差流里的一个方向](https://kisslua.vercel.app/posts/alignment-refusal-direction/)
 - [【译文】拒答在语言模型里由单一方向介导](https://kisslua.vercel.app/posts/translation-refusal-direction/)
 - [DSH 架构拆解（一）：没有内核的 harness——Cordis 的五个概念](https://kisslua.vercel.app/posts/dsh-01-skeleton/)
 - [pi 源码阅读（七）：循环的下半场，agent_end 之后还有一圈](https://kisslua.vercel.app/posts/pi-07-recovery/)
-- [pi 源码阅读（八）：扩展能注册什么，能改什么，改不了什么](https://kisslua.vercel.app/posts/pi-08-extensions/)
-- [pi 源码阅读（九）：启动时到底装配了什么](https://kisslua.vercel.app/posts/pi-09-startup/)
-- [pi 源码阅读（十）：缓存的账，是一次期望收益计算](https://kisslua.vercel.app/posts/pi-10-cache/)
-- [pi 源码阅读（六）：会话是一棵树，压缩是一个检查点](https://kisslua.vercel.app/posts/pi-06-session-tree/)
-- [pi 源码阅读（五）：评测不是跑一遍，是一门实验课](https://kisslua.vercel.app/posts/pi-05-evals/)
-- [pi 源码阅读（三）：权限不是一个模块，是一个接缝](https://kisslua.vercel.app/posts/pi-03-permission/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
