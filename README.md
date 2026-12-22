@@ -14,6 +14,7 @@
 ## 📝 最新文章
 
 <!-- BLOG-POST-LIST:START -->
+- [为什么 Go 天生适合并发：goroutine 与 Java 虚拟线程的对比](https://kisslua.vercel.app/posts/go-vs-java-virtual-threads/)
 - [上线即破甲：DeepSeek 1214 这 88 分钟里到底发生了什么？](https://kisslua.vercel.app/posts/deepseek-1214-88-minutes/)
 - [Agent 评测（五）：如果我来设计一套 agent eval](https://kisslua.vercel.app/posts/agent-eval-05-design-your-own/)
 - [Agent 评测（四）：基准工程——pin、frame、cell 与 pass^k](https://kisslua.vercel.app/posts/agent-eval-04-benchmark-engineering/)
@@ -23,7 +24,6 @@
 - [Agent 评测（零）：当一个 Agent 没有 pass/fail，评测到底难在哪](https://kisslua.vercel.app/posts/agent-eval-00-why-hard/)
 - [破甲的技术底子：拒答只是残差流里的一个方向](https://kisslua.vercel.app/posts/alignment-refusal-direction/)
 - [【译文】拒答在语言模型里由单一方向介导](https://kisslua.vercel.app/posts/translation-refusal-direction/)
-- [DSH 架构拆解（一）：没有内核的 harness——Cordis 的五个概念](https://kisslua.vercel.app/posts/dsh-01-skeleton/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
